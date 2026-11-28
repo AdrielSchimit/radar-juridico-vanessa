@@ -1,7 +1,7 @@
 {
   "day": "2026-11-28",
-  "checkedAt": "2026-11-28T09:55:37-03:00",
-  "coverage": "Amostra pública não exaustiva; datas originais explícitas nas fontes públicas, horários com precisão de minuto. Relatos sujeitos a análise documental, sem prospecção individual.",
+  "checkedAt": "2026-11-28T15:56:43-03:00",
+  "coverage": "Amostra pública não exaustiva; sete registros da manhã consolidados e três novas publicações com data original explícita. Horários com precisão de minuto. Relatos sujeitos a análise documental, sem prospecção individual.",
   "cases": [
     {
       "id": "LWklAfdUwq86Wh0U",
@@ -86,6 +86,42 @@
       "action": "Examinar prestação dos serviços e critérios de coparticipação.",
       "docs": "Contrato, fatura e protocolos.",
       "url": "https://www.reclameaqui.com.br/hapvida-saude/hapvida-cobra-exames-sem-resultado-e-dificulta-negociacao_i_j7XA2TKxee-PDc/"
+    },
+    {
+      "id": "Iogn1x-OMc0y5DD3",
+      "publishedAt": "2026-11-28T10:05:00-03:00",
+      "area": "Saúde",
+      "organization": "Hapvida Saúde",
+      "title": "Divergências no faturamento empresarial",
+      "summary": "Relato de boletos sem detalhamento e pagamento cuja baixa é contestada.",
+      "priority": "Avaliar primeiro",
+      "action": "Conferir vigência, faturamento e baixa dos pagamentos.",
+      "docs": "Contrato, boletos, comprovantes e protocolos.",
+      "url": "https://www.reclameaqui.com.br/hapvida-saude/falha-no-envio-de-boletos-cobrancas-indevidas-e-falta-de-transparencia-no-plano-empresarial_Iogn1x-OMc0y5DD3/"
+    },
+    {
+      "id": "APgGg6GTtLwwdR-O",
+      "publishedAt": "2026-11-28T07:25:00-03:00",
+      "area": "Transporte",
+      "organization": "Sem Parar",
+      "title": "Restituição parcial de saldo",
+      "summary": "Relato de devolução parcial de recarga não utilizada.",
+      "priority": "Revisar provas",
+      "action": "Conciliar recarga, saldo e restituição.",
+      "docs": "Extratos, comprovantes e protocolos.",
+      "url": "https://www.reclameaqui.com.br/sem-parar/nao-recebi-o-reembolso-integral-de-r-00-que-paguei-via-pix_APgGg6GTtLwwdR-O/"
+    },
+    {
+      "id": "64-ggfeuvBjw6Tcs",
+      "publishedAt": "2026-11-28T09:30:00-03:00",
+      "area": "Empresarial",
+      "organization": "TotalPass",
+      "title": "Cobrança anual contestada",
+      "summary": "Relato de cobrança superior a R$ 700 após oferta de continuidade de serviço e recusa de cancelamento com restituição.",
+      "priority": "Revisar provas",
+      "action": "Examinar oferta, consentimento e condições de desistência.",
+      "docs": "Oferta, contrato, fatura e protocolos.",
+      "url": "https://www.reclameaqui.com.br/totalpass-participacoes-ltda/nao-recebi-o-servico-e-a-empresa-negou-meu-reembolso_64-ggfeuvBjw6Tcs/"
     }
   ]
 }
