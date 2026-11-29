@@ -1,6 +1,6 @@
 {
   "day": "2026-11-29",
-  "checkedAt": "2026-11-29T10:03:56-03:00",
+  "checkedAt": "2026-11-29T15:55:23-03:00",
   "coverage": "Amostra pública não exaustiva; data original explícita nas fontes. Horários com precisão de minuto, segundos normalizados. Relatos não comprovados, destinados à análise documental sem prospecção individual.",
   "cases": [
     {
@@ -98,6 +98,54 @@
       "action": "Conferir oferta, modalidade de contratação e prazo de desistência.",
       "docs": "Oferta, contrato, comprovante e protocolos.",
       "url": "https://www.reclameaqui.com.br/inner-ai/quero-cancelar-meu-plano-anual-da-inner-ai-e-ter-reembolso-integral_LkAcZbZoQTyxyMO4/"
+    },
+    {
+      "id": "8CBa509k7ZhOEcWO",
+      "publishedAt": "2026-11-29T09:11:00-03:00",
+      "area": "Saúde",
+      "organization": "NotreDame Intermédica",
+      "title": "Cancelamento de plano empresarial",
+      "summary": "Relato de redução de atendimento regional e dificuldade de cancelar o plano.",
+      "priority": "Avaliar primeiro",
+      "action": "Conferir rede contratada, alterações comunicadas e regras de rescisão.",
+      "docs": "Contrato, rede credenciada e protocolos.",
+      "url": "https://www.reclameaqui.com.br/notredame-intermedica/nao-consigo-cancelar-meu-plano-de-saude-clinipam-e-a-qualidade-caiu_8CBa509k7ZhOEcWO/"
+    },
+    {
+      "id": "GhuRTt8UZiKH50mV",
+      "publishedAt": "2026-11-29T09:55:00-03:00",
+      "area": "Bancário",
+      "organization": "Porto Bank",
+      "title": "Estorno revertido na fatura",
+      "summary": "Relato de crédito de reembolso posteriormente revertido apesar de confirmação da loja.",
+      "priority": "Revisar provas",
+      "action": "Conciliar lançamentos e rastrear o estorno junto ao emissor.",
+      "docs": "Fatura, carta de cancelamento e protocolos.",
+      "url": "https://www.reclameaqui.com.br/portoseg-s-a-credito-financiamento-e-investimento/credito-de-reembolso-foi-cancelado-indevidamente-pela-porto-conforme-anexos_GhuRTt8UZiKH50mV/"
+    },
+    {
+      "id": "iwRWU7xhcIB6bWuC",
+      "publishedAt": "2026-11-29T10:05:00-03:00",
+      "area": "Contratual",
+      "organization": "Hubla",
+      "title": "Renovação com aumento contestado",
+      "summary": "Relato de renovação por valor superior e recusa de restituição; há notícia de ação já ajuizada.",
+      "priority": "Revisar provas",
+      "action": "Examinar condições de renovação e eventual processo existente, sem duplicar medidas.",
+      "docs": "Contrato, fatura, notificações e autos.",
+      "url": "https://www.reclameaqui.com.br/chatpay-tecnologia/hubla-renova-assinatura-pelo-dobro-do-valor-e-nega-reembolso-solicitado-no-mesmo-dia_iwRWU7xhcIB6bWuC/"
+    },
+    {
+      "id": "t0KOFtRfUJdMenqD",
+      "publishedAt": "2026-11-29T07:14:00-03:00",
+      "area": "Bancário",
+      "organization": "Serasa",
+      "title": "Saldo de financiamento contestado",
+      "summary": "Relato de encargos elevados em dívida de veículo reconhecida pelo consumidor.",
+      "priority": "Revisar provas",
+      "action": "Identificar credor e conferir evolução do saldo, sem presumir abusividade.",
+      "docs": "Contrato, histórico de pagamentos e demonstrativo do débito.",
+      "url": "https://www.reclameaqui.com.br/serasa/quero-negociar-e-quitar-minha-divida-de-financiamento-de-veiculo-com-desconto_t0KOFtRfUJdMenqD/"
     }
   ]
 }
