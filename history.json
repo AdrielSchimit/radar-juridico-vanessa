@@ -1352,5 +1352,72 @@
         "url": "https://www.reclameaqui.com.br/caixa-economica-federal/nao-consigo-negociar-parcelas-atrasadas-do-meu-financiamento-habitacional_p23fICLaPzJES89b/"
       }
     ]
+  },
+  "2026-12-01": {
+    "day": "2026-12-01",
+    "checkedAt": "2026-12-01T09:55:19-03:00",
+    "coverage": "Amostra pública não exaustiva; data e horário originais explícitos nas páginas indexadas, segundos normalizados. Relatos não comprovados, sem prospecção individual.",
+    "cases": [
+      {
+        "id": "E_rzAw3fsTTfRRTI",
+        "publishedAt": "2026-12-01T00:24:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Metrocasa",
+        "title": "Alteração de preço após assinatura",
+        "summary": "Relato de novo contrato com preço superior após assinatura e pagamento de entrada de R$ 3 mil.",
+        "priority": "Avaliar primeiro",
+        "action": "Comparar instrumentos e condições de eficácia.",
+        "docs": "Contratos, proposta e comprovante.",
+        "url": "https://www.reclameaqui.com.br/construtora-metrocasa/construtora-alterou-valor-do-meu-apartamento-apos-assinatura-do-contrato_E_rzAw3fsTTfRRTI/"
+      },
+      {
+        "id": "0M5z1SisKIZo4L2w",
+        "publishedAt": "2026-12-01T00:49:00-03:00",
+        "area": "Bancário",
+        "organization": "Caixa Vida e Previdência",
+        "title": "Seguro associado a financiamento",
+        "summary": "Relato de condicionamento de financiamento à contratação de seguro de R$ 5.735,81 e restituição parcial.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar liberdade de contratação e restituição.",
+        "docs": "Apólice, financiamento, comprovantes e comunicações.",
+        "url": "https://www.reclameaqui.com.br/caixa-previdencia-s-a/venda-casada-de-seguro-de-vida-no-financiamento-habitacional_0M5z1SisKIZo4L2w/"
+      },
+      {
+        "id": "WE4e9B_yieQBJres",
+        "publishedAt": "2026-12-01T06:41:00-03:00",
+        "area": "Bancário",
+        "organization": "Neon Pagamentos",
+        "title": "Bloqueio de conta",
+        "summary": "Relato de bloqueio após operação Pix e demora na resolução.",
+        "priority": "Revisar provas",
+        "action": "Examinar justificativa, duração e regras contratuais.",
+        "docs": "Extratos, avisos e protocolos.",
+        "url": "https://www.reclameaqui.com.br/banco-neon/minha-conta-neon-foi-bloqueada-e-ninguem-resolve-em-72h_WE4e9B_yieQBJres/"
+      },
+      {
+        "id": "c7uWrmd23a8wMqpZ",
+        "publishedAt": "2026-12-01T01:31:00-03:00",
+        "area": "Saúde",
+        "organization": "CASSI",
+        "title": "Encerramento de cobertura contestado",
+        "summary": "Relato de encerramento de plano por divergência cadastral e pedido de restabelecimento.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar elegibilidade e notificações.",
+        "docs": "Contrato, comprovantes de elegibilidade e notificações.",
+        "url": "https://www.reclameaqui.com.br/cassi-caixa-de-assistencia-aos-funcionarios-do-banco-do-brasil/meu-plano-cassi-foi-encerrado-indevidamente-e-nao-reestabelecem-mesmo-com-comprovantes_c7uWrmd23a8wMqpZ/"
+      },
+      {
+        "id": "3Hr6eIPsJAJnQQLx",
+        "publishedAt": "2026-12-01T06:54:00-03:00",
+        "area": "Empresarial",
+        "organization": "SulAmérica Saúde e Odonto",
+        "title": "Cancelamento de cobertura coletiva",
+        "summary": "Relato de dificuldade de emissão de boletos, cancelamento de cobertura de funcionários e registro negativo contestado.",
+        "priority": "Avaliar primeiro",
+        "action": "Examinar regras de notificação e tentativas de pagamento.",
+        "docs": "Contrato coletivo, boletos, protocolos e notificações.",
+        "url": "https://www.reclameaqui.com.br/sulamerica-saude/nao-consigo-pagar-boletos-e-meu-cpf-foi-negativado-indevidamente_3Hr6eIPsJAJnQQLx/"
+      }
+    ]
   }
 }
