@@ -1422,8 +1422,8 @@
   },
   "2026-12-06": {
     "day": "2026-12-06",
-    "checkedAt": "2026-12-06T10:03:36-03:00",
-    "coverage": "Amostra pública não exaustiva. Resultados encontrados remetem a publicações anteriores ou referências relacionadas sem validação da página original do dia; nenhum novo caso confirmado.",
+    "checkedAt": "2026-12-06T15:55:16-03:00",
+    "coverage": "Amostra pública não exaustiva; pesquisa da tarde encontrou referências relacionadas a retenção de saldo, financiamento, consignado, gravame e cancelamento de serviços, sem validação das páginas originais do dia. Nenhum caso novo confirmado.",
     "cases": []
   }
 }
