@@ -1428,8 +1428,69 @@
   },
   "2026-12-07": {
     "day": "2026-12-07",
-    "checkedAt": "2026-12-07T10:03:36-03:00",
-    "coverage": "Amostra pública não exaustiva. Referências relacionadas a amortização imobiliária, consignado e indisponibilidade de conta bancária foram encontradas, mas as páginas originais do dia não foram validadas. Nenhum caso confirmado.",
-    "cases": []
+    "checkedAt": "2026-12-07T16:03:31-03:00",
+    "coverage": "Amostra pública não exaustiva; data e hora originais verificadas nas páginas individuais indexadas. Relatos não comprovam ilícitos. Seleção bancária e empresarial; demais áreas sem seleção validada nesta amostra.",
+    "cases": [
+      {
+        "id": "xhZIkSBOHMjatHKf",
+        "publishedAt": "2026-12-07T11:11:00-03:00",
+        "area": "Empresarial",
+        "organization": "InfinitePay",
+        "title": "Divergência no saldo devedor e retenção de recebíveis",
+        "summary": "Relato de aumento do saldo de crédito de R$ 12 mil para R$ 66 mil e retenção de vendas com impacto na operação empresarial.",
+        "priority": "Avaliar primeiro",
+        "action": "Revisar evolução da dívida e condições de retenção.",
+        "docs": "Contrato, extratos de recebíveis e memória de cálculo.",
+        "url": "https://www.reclameaqui.com.br/infinite-pay/meu-emprestimo-de-r-12-virou-r-66-com-encargos-abusivos_xhZIkSBOHMjatHKf/"
+      },
+      {
+        "id": "lxvfHhCe-05biIAq",
+        "publishedAt": "2026-12-07T01:55:00-03:00",
+        "area": "Bancário",
+        "organization": "Ágil",
+        "title": "Contrato consignado contestado",
+        "summary": "Relato de registro de contrato ativo sem assinatura ou recebimento de recursos, com dificuldade de cancelamento.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar consentimento e efetiva liberação do crédito.",
+        "docs": "Proposta, registro contratual e extratos.",
+        "url": "https://www.reclameaqui.com.br/grupo-adriano-cobuccio/nao-consigo-cancelar-proposta-de-emprestimo-que-nao-assinei_lxvfHhCe-05biIAq/"
+      },
+      {
+        "id": "fDIeYpZM_77v3L8p",
+        "publishedAt": "2026-12-07T00:01:00-03:00",
+        "area": "Bancário",
+        "organization": "SuperSim",
+        "title": "Divergência entre oferta e parcelamento",
+        "summary": "Relato de contratação em quatro parcelas após oferta de três.",
+        "priority": "Revisar provas",
+        "action": "Comparar oferta e contrato final.",
+        "docs": "Oferta, contrato e demonstrativo de parcelas.",
+        "url": "https://www.reclameaqui.com.br/supersim-emp-restimo/engano_fDIeYpZM_77v3L8p/"
+      },
+      {
+        "id": "ey6Bw0hLzL5Q9OHG",
+        "publishedAt": "2026-12-07T09:11:00-03:00",
+        "area": "Bancário",
+        "organization": "Ágil",
+        "title": "Crédito não recebido com parcela próxima do vencimento",
+        "summary": "Relato de empréstimo solicitado em novembro sem depósito até a proximidade do primeiro vencimento.",
+        "priority": "Revisar provas",
+        "action": "Conferir liberação e exigibilidade das parcelas.",
+        "docs": "Contrato, extratos e cronograma de pagamentos.",
+        "url": "https://www.reclameaqui.com.br/grupo-adriano-cobuccio/nao-recebi-o-emprestimo-que-fiz-em-novembro-e-ja-vai-vencer-a-primeira-parcela_ey6Bw0hLzL5Q9OHG/"
+      },
+      {
+        "id": "84NiB_mSel9f6kM3",
+        "publishedAt": "2026-12-07T06:03:00-03:00",
+        "area": "Bancário",
+        "organization": "Vem Benefícios",
+        "title": "Dificuldade de quitação e liberação de margem",
+        "summary": "Relato de tentativas por meses de quitar saldo residual e liberar margem consignável.",
+        "priority": "Revisar provas",
+        "action": "Conferir saldo e procedimentos de quitação.",
+        "docs": "Contrato, demonstrativo de saldo e protocolos.",
+        "url": "https://www.reclameaqui.com.br/vem-beneficios-1/quero-liberar-minha-margem-consignado-e-a-empresa-nao-resolve_84NiB_mSel9f6kM3/"
+      }
+    ]
   }
 }
