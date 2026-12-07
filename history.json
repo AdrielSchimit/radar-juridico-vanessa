@@ -1425,5 +1425,11 @@
     "checkedAt": "2026-12-06T15:55:16-03:00",
     "coverage": "Amostra pública não exaustiva; pesquisa da tarde encontrou referências relacionadas a retenção de saldo, financiamento, consignado, gravame e cancelamento de serviços, sem validação das páginas originais do dia. Nenhum caso novo confirmado.",
     "cases": []
+  },
+  "2026-12-07": {
+    "day": "2026-12-07",
+    "checkedAt": "2026-12-07T10:03:36-03:00",
+    "coverage": "Amostra pública não exaustiva. Referências relacionadas a amortização imobiliária, consignado e indisponibilidade de conta bancária foram encontradas, mas as páginas originais do dia não foram validadas. Nenhum caso confirmado.",
+    "cases": []
   }
 }
