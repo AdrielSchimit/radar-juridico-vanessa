@@ -1,7 +1,7 @@
 {
   "day": "2026-12-08",
-  "checkedAt": "2026-12-08T10:03:14-03:00",
-  "coverage": "Amostra pública não exaustiva; data e hora originais verificadas no conteúdo indexado das páginas individuais. Seleção bancária e saúde, sem detalhes clínicos ou identificadores pessoais. Demais áreas sem seleção validada nesta amostra. Relatos não comprovam ilícitos.",
+  "checkedAt": "2026-12-08T15:56:03-03:00",
+  "coverage": "Amostra pública não exaustiva; publicações originais verificadas no conteúdo indexado, consolidando os casos da manhã e da tarde. Demais áreas sem novos casos substanciais validados. Relatos não comprovam ilícitos.",
   "cases": [
     {
       "id": "vhFdq6ahOncJZ577",
@@ -38,6 +38,18 @@
       "action": "Avaliar regras de reembolso e canais disponíveis.",
       "docs": "Condições contratuais, comprovantes e protocolos.",
       "url": "https://www.reclameaqui.com.br/bradesco-saude/nao-consigo-pedir-reembolso-e-o-sistema-da-erro_7_AH9cwK4MYMx-O2/"
+    },
+    {
+      "id": "WG6ymtZ-NKNbsgjT",
+      "publishedAt": "2026-12-08T01:23:00-03:00",
+      "area": "Bancário",
+      "organization": "Alfa",
+      "title": "Margem consignável não liberada após quitação",
+      "summary": "Relato de demora de 13 dias na liberação da margem após pagamento integral.",
+      "priority": "Revisar provas",
+      "action": "Conferir quitação e prazo aplicável à liberação.",
+      "docs": "Contrato, comprovante de quitação e extrato de margem.",
+      "url": "https://www.reclameaqui.com.br/alfa2/minha-margem-consignado-nao-foi-liberada-apos-quitacao-em-2411_WG6ymtZ-NKNbsgjT/"
     }
   ]
 }
