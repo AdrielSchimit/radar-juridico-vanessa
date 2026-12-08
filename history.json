@@ -1492,5 +1492,48 @@
         "url": "https://www.reclameaqui.com.br/vem-beneficios-1/quero-liberar-minha-margem-consignado-e-a-empresa-nao-resolve_84NiB_mSel9f6kM3/"
       }
     ]
+  },
+  "2026-12-08": {
+    "day": "2026-12-08",
+    "checkedAt": "2026-12-08T10:03:14-03:00",
+    "coverage": "Amostra pública não exaustiva; data e hora originais verificadas no conteúdo indexado das páginas individuais. Seleção bancária e saúde, sem detalhes clínicos ou identificadores pessoais. Demais áreas sem seleção validada nesta amostra. Relatos não comprovam ilícitos.",
+    "cases": [
+      {
+        "id": "vhFdq6ahOncJZ577",
+        "publishedAt": "2026-12-08T08:38:00-03:00",
+        "area": "Bancário",
+        "organization": "Afinz",
+        "title": "Descontos recorrentes contestados",
+        "summary": "Relato de descontos mantidos apesar de intenção de quitar integralmente a dívida.",
+        "priority": "Revisar provas",
+        "action": "Conferir saldo e autorização dos descontos.",
+        "docs": "Contrato, extratos e protocolos.",
+        "url": "https://www.reclameaqui.com.br/sorocred/solicito-suspensao-de-descontos-indevidos-em-minha-conta-bancaria_vhFdq6ahOncJZ577/"
+      },
+      {
+        "id": "c57j8sKRU4LhO-3E",
+        "publishedAt": "2026-12-08T00:23:00-03:00",
+        "area": "Bancário",
+        "organization": "Renegociação Itaú",
+        "title": "Pedido de renegociação de empréstimos",
+        "summary": "Relato de prestações mensais superiores a R$ 5 mil e propostas de renegociação consideradas inviáveis.",
+        "priority": "Revisar provas",
+        "action": "Analisar condições contratuais e alternativas de renegociação.",
+        "docs": "Contratos, propostas e demonstrativos.",
+        "url": "https://www.reclameaqui.com.br/renegociacao-itau/nao-consigo-pagar-meus-emprestimos-pessoais-e-o-banco-nao-oferece-solucao_c57j8sKRU4LhO-3E/"
+      },
+      {
+        "id": "7_AH9cwK4MYMx-O2",
+        "publishedAt": "2026-12-08T03:06:00-03:00",
+        "area": "Saúde",
+        "organization": "Bradesco Saúde",
+        "title": "Obstáculo ao pedido de reembolso",
+        "summary": "Relato de falhas no sistema de solicitação de reembolso por mais de um mês.",
+        "priority": "Revisar provas",
+        "action": "Avaliar regras de reembolso e canais disponíveis.",
+        "docs": "Condições contratuais, comprovantes e protocolos.",
+        "url": "https://www.reclameaqui.com.br/bradesco-saude/nao-consigo-pedir-reembolso-e-o-sistema-da-erro_7_AH9cwK4MYMx-O2/"
+      }
+    ]
   }
 }
