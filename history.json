@@ -1550,8 +1550,8 @@
   },
   "2026-12-09": {
     "day": "2026-12-09",
-    "checkedAt": "2026-12-09T09:56:12-03:00",
-    "coverage": "Amostra pública não exaustiva; data e horário originais verificados no conteúdo indexado das páginas individuais. Resultados validados concentrados na área bancária. Relatos não comprovam ilícitos.",
+    "checkedAt": "2026-12-09T16:04:06-03:00",
+    "coverage": "Amostra pública não exaustiva; data e horário originais no conteúdo indexado das páginas individuais. Consolidação dos registros da manhã e tarde. Relatos não comprovam ilícitos.",
     "cases": [
       {
         "id": "VfUkSQkpqow7oq4C",
@@ -1612,6 +1612,90 @@
         "action": "Comparar cronogramas e autorização.",
         "docs": "Contrato, extratos e aditivos.",
         "url": "https://www.reclameaqui.com.br/meutudo-s-a-sociedade-de-credito-financiamento-e-investimento/renegociaram-meu-emprestimo-sem-minha-permissao-e-alteraram-o-prazo-de-quitacao_IcZHfP7gIrVATtRw/"
+      },
+      {
+        "id": "cuLKT7LaVT2aJF0k",
+        "publishedAt": "2026-12-09T07:20:00-03:00",
+        "area": "Bancário",
+        "organization": "99Pay",
+        "title": "Prazo de empréstimo contestado",
+        "summary": "Relato de mudança de 18 para 12 parcelas e dificuldade de antecipação.",
+        "priority": "Revisar provas",
+        "action": "Comparar oferta e contrato.",
+        "docs": "Contrato, simulação e protocolos.",
+        "url": "https://www.reclameaqui.com.br/99pay/contratei-emprestimo-em-18-parcelas-e-mudou-para-12-sem-autorizacao_cuLKT7LaVT2aJF0k/"
+      },
+      {
+        "id": "2CTPUSeoK2NNRV6n",
+        "publishedAt": "2026-12-09T08:39:00-03:00",
+        "area": "Bancário",
+        "organization": "Porto Bank",
+        "title": "Tarifa contratual contestada",
+        "summary": "Relato de tarifa de R$ 1.999 em crédito com garantia veicular.",
+        "priority": "Revisar provas",
+        "action": "Conferir informação prévia e composição do custo.",
+        "docs": "Contrato, CET e gravações.",
+        "url": "https://www.reclameaqui.com.br/porto-bank-cartao-financiamento-conta-digital-fianca-locaticia-e-capital/tarifa-indevida-de-r-1-00-confeccao-de-cadastro-para-inicio-de-relacionamento-cobrada-sem-meu-conhecimento_2CTPUSeoK2NNRV6n/"
+      },
+      {
+        "id": "e7G9d6SQCUZYe51Y",
+        "publishedAt": "2026-12-09T00:24:00-03:00",
+        "area": "Bancário",
+        "organization": "Itaú",
+        "title": "Contratação de crédito contestada",
+        "summary": "Relato de empréstimo não reconhecido com descontos recorrentes.",
+        "priority": "Avaliar primeiro",
+        "action": "Examinar evidências de autorização.",
+        "docs": "Contrato, extratos e registros de autenticação.",
+        "url": "https://www.reclameaqui.com.br/itau-emprestimo-consignado/fui-e-fizeram-emprestimo-no-meu-celular-banco-nao-resolve_e7G9d6SQCUZYe51Y/"
+      },
+      {
+        "id": "wjbuDXuc8RGM_-7P",
+        "publishedAt": "2026-12-09T08:49:00-03:00",
+        "area": "Bancário",
+        "organization": "Inter",
+        "title": "Acesso ao contrato e renegociação",
+        "summary": "Relato de dificuldade para obter contrato e negociar crédito consignado.",
+        "priority": "Revisar provas",
+        "action": "Conferir documentação e custo efetivo.",
+        "docs": "Contrato, CET e protocolos.",
+        "url": "https://www.reclameaqui.com.br/inter/banco-inter-dificulta-renegociacao-de-consignado-privado-e-nao-disponibiliza-contrato-no-aplicativo_wjbuDXuc8RGM_-7P/"
+      },
+      {
+        "id": "eS21NTrbVNk8y4CQ",
+        "publishedAt": "2026-12-09T10:27:00-03:00",
+        "area": "Saúde",
+        "organization": "SulAmérica",
+        "title": "Reembolso e rede credenciada",
+        "summary": "Relato de divergência entre custo de procedimento e reembolso informado, além de dificuldade de acesso à rede.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar cobertura e disponibilidade da rede.",
+        "docs": "Contrato, tabela de reembolso e protocolos.",
+        "url": "https://www.reclameaqui.com.br/sulamerica-saude/nao-consigo-informacoes-sobre-reembolso-de-cirurgia-e-clinicas-indicadas-nao-atendem_eS21NTrbVNk8y4CQ/"
+      },
+      {
+        "id": "tiMOJJy9UIPzp5F4",
+        "publishedAt": "2026-12-09T11:09:00-03:00",
+        "area": "Saúde",
+        "organization": "Seguros Unimed",
+        "title": "Disponibilidade de rede assistencial",
+        "summary": "Relato de dificuldade de agendamento de atendimento necessário a procedimento.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar cobertura e alternativas assistenciais.",
+        "docs": "Solicitação assistencial e protocolos.",
+        "url": "https://www.reclameaqui.com.br/unimed-seguradora/nao-consigo-agendar-cirurgia-e-consulta-pre-anestesica-pelo-plano-de-saude_tiMOJJy9UIPzp5F4/"
+      },
+      {
+        "id": "eSus7r99Pgmp1EDt",
+        "publishedAt": "2026-12-09T09:58:00-03:00",
+        "area": "Saúde",
+        "organization": "SC Saúde",
+        "title": "Autorização pendente",
+        "summary": "Relato de autorização pendente com prazo próximo para procedimento agendado.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar prazos e documentação exigida.",
+        "docs": "Guia, contrato e protocolos.",
+        "url": "https://www.reclameaqui.com.br/plano-sc-saude/solicito-prioridade-na-autorizacao-de-cirurgia-com-guia_eSus7r99Pgmp1EDt/"
       }
     ]
   }
