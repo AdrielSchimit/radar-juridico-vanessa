@@ -1,55 +1,67 @@
 {
-  "day": "2026-12-08",
-  "checkedAt": "2026-12-08T15:56:03-03:00",
-  "coverage": "Amostra pública não exaustiva; publicações originais verificadas no conteúdo indexado, consolidando os casos da manhã e da tarde. Demais áreas sem novos casos substanciais validados. Relatos não comprovam ilícitos.",
+  "day": "2026-12-09",
+  "checkedAt": "2026-12-09T09:56:12-03:00",
+  "coverage": "Amostra pública não exaustiva; data e horário originais verificados no conteúdo indexado das páginas individuais. Resultados validados concentrados na área bancária. Relatos não comprovam ilícitos.",
   "cases": [
     {
-      "id": "vhFdq6ahOncJZ577",
-      "publishedAt": "2026-12-08T08:38:00-03:00",
+      "id": "VfUkSQkpqow7oq4C",
+      "publishedAt": "2026-12-09T05:11:00-03:00",
       "area": "Bancário",
-      "organization": "Afinz",
-      "title": "Descontos recorrentes contestados",
-      "summary": "Relato de descontos mantidos apesar de intenção de quitar integralmente a dívida.",
+      "organization": "Dataprev",
+      "title": "Baixa de empréstimo quitado",
+      "summary": "Relato de divergência entre registros de quitação e baixa do empréstimo.",
       "priority": "Revisar provas",
-      "action": "Conferir saldo e autorização dos descontos.",
-      "docs": "Contrato, extratos e protocolos.",
-      "url": "https://www.reclameaqui.com.br/sorocred/solicito-suspensao-de-descontos-indevidos-em-minha-conta-bancaria_vhFdq6ahOncJZ577/"
+      "action": "Conferir registros e responsabilidades.",
+      "docs": "Comprovante de quitação e protocolos.",
+      "url": "https://www.reclameaqui.com.br/dataprev-empresa-de-tecnologia-e-informacoes-da-previdencia-social/nao-dao-baixa-em-meu-emprestimo-quitado-e-ninguem-resolve_VfUkSQkpqow7oq4C/"
     },
     {
-      "id": "c57j8sKRU4LhO-3E",
-      "publishedAt": "2026-12-08T00:23:00-03:00",
+      "id": "tM_isf3xGp365RQv",
+      "publishedAt": "2026-12-09T02:08:00-03:00",
       "area": "Bancário",
-      "organization": "Renegociação Itaú",
-      "title": "Pedido de renegociação de empréstimos",
-      "summary": "Relato de prestações mensais superiores a R$ 5 mil e propostas de renegociação consideradas inviáveis.",
+      "organization": "Banco PAN",
+      "title": "Alteração contratual contestada",
+      "summary": "Relato de aumento do prazo e quantidade de parcelas sem consentimento reconhecido.",
       "priority": "Revisar provas",
-      "action": "Analisar condições contratuais e alternativas de renegociação.",
-      "docs": "Contratos, propostas e demonstrativos.",
-      "url": "https://www.reclameaqui.com.br/renegociacao-itau/nao-consigo-pagar-meus-emprestimos-pessoais-e-o-banco-nao-oferece-solucao_c57j8sKRU4LhO-3E/"
+      "action": "Comparar contrato e aditivos.",
+      "docs": "Contrato, aditivos e extratos.",
+      "url": "https://www.reclameaqui.com.br/banco-pan/contrato-de-emprestimo-alterado-sem-minha-autorizacao-e-dificuldade-de-atendimento_tM_isf3xGp365RQv/"
     },
     {
-      "id": "7_AH9cwK4MYMx-O2",
-      "publishedAt": "2026-12-08T03:06:00-03:00",
-      "area": "Saúde",
-      "organization": "Bradesco Saúde",
-      "title": "Obstáculo ao pedido de reembolso",
-      "summary": "Relato de falhas no sistema de solicitação de reembolso por mais de um mês.",
+      "id": "_-4F6c4JrxWf45yd",
+      "publishedAt": "2026-12-09T00:30:00-03:00",
+      "area": "Bancário",
+      "organization": "Ágil",
+      "title": "Atraso na liberação de crédito",
+      "summary": "Relato de liberação após sete dias e pedido de cancelamento de contratação telefônica.",
       "priority": "Revisar provas",
-      "action": "Avaliar regras de reembolso e canais disponíveis.",
-      "docs": "Condições contratuais, comprovantes e protocolos.",
-      "url": "https://www.reclameaqui.com.br/bradesco-saude/nao-consigo-pedir-reembolso-e-o-sistema-da-erro_7_AH9cwK4MYMx-O2/"
+      "action": "Examinar prazo contratado e condições de cancelamento.",
+      "docs": "Contrato, gravação e comprovante de crédito.",
+      "url": "https://www.reclameaqui.com.br/grupo-adriano-cobuccio/solicito-cancelamento-de-emprestimo-por-atraso-na-liberacao-do-valor__-4F6c4JrxWf45yd/"
     },
     {
-      "id": "WG6ymtZ-NKNbsgjT",
-      "publishedAt": "2026-12-08T01:23:00-03:00",
+      "id": "7GaiKJRzM35QkBr7",
+      "publishedAt": "2026-12-09T04:38:00-03:00",
       "area": "Bancário",
-      "organization": "Alfa",
-      "title": "Margem consignável não liberada após quitação",
-      "summary": "Relato de demora de 13 dias na liberação da margem após pagamento integral.",
+      "organization": "Somapay",
+      "title": "Saldo bloqueado após tentativa de quitação",
+      "summary": "Relato de reserva de saldo e aumento de encargos após falha de pagamento.",
       "priority": "Revisar provas",
-      "action": "Conferir quitação e prazo aplicável à liberação.",
-      "docs": "Contrato, comprovante de quitação e extrato de margem.",
-      "url": "https://www.reclameaqui.com.br/alfa2/minha-margem-consignado-nao-foi-liberada-apos-quitacao-em-2411_WG6ymtZ-NKNbsgjT/"
+      "action": "Conferir registros de pagamento e cálculo de encargos.",
+      "docs": "Extratos, contrato e protocolos.",
+      "url": "https://www.reclameaqui.com.br/somapay-conta-digital/somapay-bloqueou-meu-dinheiro-e-aumentou-juros-apos-erro-no-pagamento_7GaiKJRzM35QkBr7/"
+    },
+    {
+      "id": "IcZHfP7gIrVATtRw",
+      "publishedAt": "2026-12-09T00:03:00-03:00",
+      "area": "Bancário",
+      "organization": "meutudo",
+      "title": "Renegociação contestada",
+      "summary": "Relato de alteração do cronograma de parcelas sem consentimento reconhecido.",
+      "priority": "Revisar provas",
+      "action": "Comparar cronogramas e autorização.",
+      "docs": "Contrato, extratos e aditivos.",
+      "url": "https://www.reclameaqui.com.br/meutudo-s-a-sociedade-de-credito-financiamento-e-investimento/renegociaram-meu-emprestimo-sem-minha-permissao-e-alteraram-o-prazo-de-quitacao_IcZHfP7gIrVATtRw/"
     }
   ]
 }
