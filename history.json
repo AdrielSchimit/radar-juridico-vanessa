@@ -1698,5 +1698,84 @@
         "url": "https://www.reclameaqui.com.br/plano-sc-saude/solicito-prioridade-na-autorizacao-de-cirurgia-com-guia_eSus7r99Pgmp1EDt/"
       }
     ]
+  },
+  "2026-12-10": {
+    "day": "2026-12-10",
+    "checkedAt": "2026-12-10T09:56:28-03:00",
+    "coverage": "Amostra pública não exaustiva; datas e horários originais no conteúdo indexado das páginas individuais, com precisão de minutos. Relatos não comprovam ilícitos.",
+    "cases": [
+      {
+        "id": "266862535",
+        "publishedAt": "2026-12-10T06:47:00-03:00",
+        "area": "Bancário",
+        "organization": "meutudo",
+        "title": "Descontos sem conciliação",
+        "summary": "Relato de parcelas repassadas após renegociação sem devolução ou abatimento.",
+        "priority": "Revisar provas",
+        "action": "Conferir conciliação dos pagamentos.",
+        "docs": "Contratos, extratos e comprovantes de repasse.",
+        "url": "https://www.reclameaqui.com.br/meu-tudo-financeira/nao-recebi-o-reembolso-de-valores-descontados-indevidamente_frQi_dZlrkSEa2LY/"
+      },
+      {
+        "id": "266866409",
+        "publishedAt": "2026-12-10T08:02:00-03:00",
+        "area": "Bancário",
+        "organization": "C6 Consig",
+        "title": "Reembolso após portabilidade",
+        "summary": "Relato de parcela de R$ 1.096 ainda não devolvida após portabilidade.",
+        "priority": "Revisar provas",
+        "action": "Conferir descontos e liquidação.",
+        "docs": "Contrato, portabilidade e contracheques.",
+        "url": "https://www.reclameaqui.com.br/c6-consig/nao-recebi-o-reembolso-da-parcela-do-meu-consignado-e-o-banco-descontou-indevidamente_lqfqrPEXl-BFWI05/"
+      },
+      {
+        "id": "266871013",
+        "publishedAt": "2026-12-10T08:51:00-03:00",
+        "area": "Bancário",
+        "organization": "Crefisa",
+        "title": "Forma de pagamento contestada",
+        "summary": "Relato de desconto em benefício apesar de pedido de pagamento por boleto.",
+        "priority": "Revisar provas",
+        "action": "Verificar autorização e condições contratuais.",
+        "docs": "Contrato, boletos e extratos.",
+        "url": "https://www.reclameaqui.com.br/crefisa/descontaram-emprestimo-do-meu-beneficio-sem-autorizacao-e-quero-meu-dinheiro-de-volta_hDmpI_lLzShN_Ppl/"
+      },
+      {
+        "id": "266859969",
+        "publishedAt": "2026-12-10T03:41:00-03:00",
+        "area": "Bancário",
+        "organization": "Crefisa",
+        "title": "Cobrança após acordo",
+        "summary": "Relato de cobrança persistente após pagamento de boleto de negociação.",
+        "priority": "Revisar provas",
+        "action": "Conferir acordo e saldo.",
+        "docs": "Acordo, boleto e comprovante.",
+        "url": "https://www.reclameaqui.com.br/crefisa/continuam-me-cobrando-o-dobro-do-valor-do-emprestimo-mesmo-apos-eu-ter-pago-o-boleto-de-negociacao_uteYLvAJ5RhIj3O0/"
+      },
+      {
+        "id": "266744833",
+        "publishedAt": "2026-12-10T02:33:00-03:00",
+        "area": "Bancário",
+        "organization": "Itaú",
+        "title": "Reembolso após renegociação",
+        "summary": "Relato de desconto de aproximadamente R$ 2 mil após renegociação.",
+        "priority": "Revisar provas",
+        "action": "Conferir liquidação e devolução.",
+        "docs": "Contrato, aditivo e extratos.",
+        "url": "https://www.reclameaqui.com.br/itau-emprestimo-consignado/quero-o-reembolso-do-meu-consignado-debitado-indevidamente-apos-renegociacao_YT4b6JVZW3F1RDnc/"
+      },
+      {
+        "id": "266860695",
+        "publishedAt": "2026-12-10T05:18:00-03:00",
+        "area": "Saúde",
+        "organization": "Hapvida",
+        "title": "Oferta de desconto contestada",
+        "summary": "Relato de divergência entre oferta de desconto de 75% na primeira mensalidade e cobrança.",
+        "priority": "Revisar provas",
+        "action": "Comparar oferta e faturamento.",
+        "docs": "Proposta, contrato e boletos.",
+        "url": "https://www.reclameaqui.com.br/hapvida-saude/fui-cobrado-indevidamente-e-nao-recebi-o-desconto-prometido-pela-hapvida_5xGhyxX-WQzpcRbw/"
+      }
+    ]
   }
 }
