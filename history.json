@@ -1701,8 +1701,8 @@
   },
   "2026-12-10": {
     "day": "2026-12-10",
-    "checkedAt": "2026-12-10T09:56:28-03:00",
-    "coverage": "Amostra pública não exaustiva; datas e horários originais no conteúdo indexado das páginas individuais, com precisão de minutos. Relatos não comprovam ilícitos.",
+    "checkedAt": "2026-12-10T16:03:18-03:00",
+    "coverage": "Amostra pública não exaustiva; datas e horários originais no conteúdo indexado das páginas individuais, com precisão de minutos. Relatos não comprovam ilícitos. Consolidado com registros da manhã.",
     "cases": [
       {
         "id": "266862535",
@@ -1775,6 +1775,78 @@
         "action": "Comparar oferta e faturamento.",
         "docs": "Proposta, contrato e boletos.",
         "url": "https://www.reclameaqui.com.br/hapvida-saude/fui-cobrado-indevidamente-e-nao-recebi-o-desconto-prometido-pela-hapvida_5xGhyxX-WQzpcRbw/"
+      },
+      {
+        "id": "266868273",
+        "publishedAt": "2026-12-10T08:24:00-03:00",
+        "area": "Bancário",
+        "organization": "Cresol",
+        "title": "Contratação não reconhecida",
+        "summary": "Relato de conta e operações de crédito não reconhecidas, somando R$ 11.998,72, com registro de dívida.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir origem e autorização das operações.",
+        "docs": "Contratos, Registrato e registros de contratação.",
+        "url": "https://www.reclameaqui.com.br/cresol/usaram-meus-dados-para-abrir-conta-e-fazer-emprestimos-na-cresol-e-sujaram-meu-nome_YMBd1O6v9HXA4bGO/"
+      },
+      {
+        "id": "266867469",
+        "publishedAt": "2026-12-10T08:15:00-03:00",
+        "area": "Bancário",
+        "organization": "Banco Santander",
+        "title": "Cobertura de seguro contestada",
+        "summary": "Relato de seguro associado a empréstimo de R$ 8.059,29 com cobertura aparentemente incompatível com o vínculo laboral.",
+        "priority": "Revisar provas",
+        "action": "Comparar cobertura e condições de contratação.",
+        "docs": "Apólice, contrato e proposta.",
+        "url": "https://www.reclameaqui.com.br/santander/contratei-emprestimo-consignado-e-fui-cobrado-por-seguro-que-nao-me-cobre_euF34Pey7gCyEKHN/"
+      },
+      {
+        "id": "266874545",
+        "publishedAt": "2026-12-10T09:19:00-03:00",
+        "area": "Bancário",
+        "organization": "Juvo",
+        "title": "Encargos de empréstimo",
+        "summary": "Relato de crédito de R$ 1.300 com parcelas totalizando R$ 3.604,32 e propostas de renegociação contestadas.",
+        "priority": "Revisar provas",
+        "action": "Comparar CET, pagamentos e taxas aplicáveis.",
+        "docs": "Contrato, memória de cálculo e propostas.",
+        "url": "https://www.reclameaqui.com.br/juvo/contratei-emprestimo-de-r-1-e-querem-me-cobrar-r-3-32_T0B8kOIrfkz_8DyU/"
+      },
+      {
+        "id": "266877749",
+        "publishedAt": "2026-12-10T09:42:00-03:00",
+        "area": "Bancário",
+        "organization": "Construfin",
+        "title": "Condições de crédito e cobrança contestadas",
+        "summary": "Relato de valor liberado inferior ao contratado e mensagens de cobrança com alegada ameaça de exposição.",
+        "priority": "Avaliar primeiro",
+        "action": "Examinar contratação e conteúdo das cobranças.",
+        "docs": "Contrato, comprovante de crédito e mensagens.",
+        "url": "https://www.reclameaqui.com.br/construfin-construtora-e-financiamento/ameacas_YFUuj9vXRLpN-ZZR/"
+      },
+      {
+        "id": "SOuLXxtX9hOaOG4V",
+        "publishedAt": "2026-12-10T10:29:00-03:00",
+        "area": "Bancário",
+        "organization": "Mêntore",
+        "title": "Acesso ao saldo devedor",
+        "summary": "Relato de descontos recorrentes sem acesso ao demonstrativo da dívida.",
+        "priority": "Revisar provas",
+        "action": "Conferir transparência e conciliação.",
+        "docs": "Contrato, extratos e protocolos.",
+        "url": "https://www.reclameaqui.com.br/mentore/nao-consigo-consultar-meu-saldo-devedor-e-o-banco-mentore-nao-oferece-atendimento_SOuLXxtX9hOaOG4V/"
+      },
+      {
+        "id": "Mb5nyRAAnw8jloO2",
+        "publishedAt": "2026-12-10T11:05:00-03:00",
+        "area": "Bancário",
+        "organization": "Facta Financeira",
+        "title": "Seguro prestamista contestado",
+        "summary": "Relato de seguro de R$ 361,66 financiado junto ao empréstimo, com questionamento do consentimento.",
+        "priority": "Revisar provas",
+        "action": "Conferir contratação opcional e encargos.",
+        "docs": "Proposta, certificado e registros de aceite.",
+        "url": "https://www.reclameaqui.com.br/facta-financeira/contestei-cobranca-de-seguro-em-emprestimo-e-solicito-cancelamento-e-restituicao_Mb5nyRAAnw8jloO2/"
       }
     ]
   }
