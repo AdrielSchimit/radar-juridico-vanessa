@@ -1849,5 +1849,144 @@
         "url": "https://www.reclameaqui.com.br/facta-financeira/contestei-cobranca-de-seguro-em-emprestimo-e-solicito-cancelamento-e-restituicao_Mb5nyRAAnw8jloO2/"
       }
     ]
+  },
+  "2026-12-11": {
+    "day": "2026-12-11",
+    "checkedAt": "2026-12-11T15:55:50-03:00",
+    "coverage": "Amostra pública não exaustiva; data e hora originais verificadas no conteúdo indexado das páginas individuais, com precisão de minutos. Relatos não comprovam ilícitos. Pesquisa bancária, saúde, imobiliária e transporte; seleção restrita a registros substanciais verificáveis.",
+    "cases": [
+      {
+        "id": "266990451",
+        "publishedAt": "2026-12-11T06:49:00-03:00",
+        "area": "Bancário",
+        "organization": "Banco do Brasil",
+        "title": "Débito antecipado contestado",
+        "summary": "Relato de débito de antecipação do décimo terceiro antes da data exibida no aplicativo.",
+        "priority": "Revisar provas",
+        "action": "Comparar vencimento e autorização de débito.",
+        "docs": "Contrato, extratos e registros de atendimento.",
+        "url": "https://www.reclameaqui.com.br/banco-do-brasil/debito-indevido-do-emprestimo-antes-do-prazo_WLLP02zTkZjWJYz7/"
+      },
+      {
+        "id": "266996107",
+        "publishedAt": "2026-12-11T08:27:00-03:00",
+        "area": "Bancário",
+        "organization": "Mêntore",
+        "title": "Encargos contestados",
+        "summary": "Relato de cobrança equivalente a três vezes o crédito recebido.",
+        "priority": "Revisar provas",
+        "action": "Conferir CET e evolução da dívida.",
+        "docs": "Contrato e demonstrativo de saldo.",
+        "url": "https://www.reclameaqui.com.br/mentore/fui-cobrado-3x-o-valor-do-emprestimo-e-nao-consigo-contato-com-o-banco_qRBNoKECIutuYJG-/"
+      },
+      {
+        "id": "267016217",
+        "publishedAt": "2026-12-11T10:53:00-03:00",
+        "area": "Bancário",
+        "organization": "Nubank",
+        "title": "Bloqueio de recursos",
+        "summary": "Relato de bloqueio de conta após recebimento de crédito e comunicação de encerramento.",
+        "priority": "Avaliar primeiro",
+        "action": "Examinar justificativa e disponibilidade dos recursos.",
+        "docs": "Extratos, contrato e comunicações.",
+        "url": "https://www.reclameaqui.com.br/nubank/nubank-bloqueou-minha-conta-apos-receber-pix-de-emprestimo-e-encerrou-meu-relacionamento_5jkJtImMJP97M-47/"
+      },
+      {
+        "id": "31jIkcnePhy1Vk9S",
+        "publishedAt": "2026-12-11T08:40:00-03:00",
+        "area": "Bancário",
+        "organization": "Santander",
+        "title": "Divergência de juros",
+        "summary": "Relato de taxa contratual de 2,07% ao mês e registro de 2,28%.",
+        "priority": "Revisar provas",
+        "action": "Comparar taxa efetiva e condições pactuadas.",
+        "docs": "CCB e demonstrativo de parcelas.",
+        "url": "https://www.reclameaqui.com.br/santander/contratei-emprestimo-com-taxa-de-207-e-santander-cobra-228_31jIkcnePhy1Vk9S/"
+      },
+      {
+        "id": "266989085",
+        "publishedAt": "2026-12-11T05:55:00-03:00",
+        "area": "Bancário",
+        "organization": "Santander",
+        "title": "Amortização pendente",
+        "summary": "Relato de tentativa de amortização sem conclusão.",
+        "priority": "Revisar provas",
+        "action": "Conferir cálculo e processamento.",
+        "docs": "Contrato, extratos e protocolos.",
+        "url": "https://www.reclameaqui.com.br/santander/nao-consigo-amortizar-emprestimo-e-banco-age-de-ma-fe_L_v6aLZw5QSHacyV/"
+      },
+      {
+        "id": "teFakhWYOetwfmY-",
+        "publishedAt": "2026-12-11T01:34:00-03:00",
+        "area": "Bancário",
+        "organization": "Santander",
+        "title": "Baixa de oito contratos",
+        "summary": "Relato de liquidação de oito operações vinculadas ao FGTS sem baixa e com juros futuros contestados.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir liquidação e abatimento de encargos.",
+        "docs": "Contratos, comprovantes de repasse e memória de cálculo.",
+        "url": "https://www.reclameaqui.com.br/santander/nao-deram-baixa-em-8-contratos-quitados-e-retiveram-juros-indevidos_teFakhWYOetwfmY-/"
+      },
+      {
+        "id": "267014355",
+        "publishedAt": "2026-12-11T10:42:00-03:00",
+        "area": "Bancário",
+        "organization": "Banco do Brasil",
+        "title": "Desconto após negociação",
+        "summary": "Relato de novo desconto em folha após pagamento negociado.",
+        "priority": "Revisar provas",
+        "action": "Conciliar pagamentos e descontos.",
+        "docs": "Acordo, comprovantes e contracheques.",
+        "url": "https://www.reclameaqui.com.br/banco-do-brasil/fui-cobrado-indevidamente-no-consignado-e-o-banco-nao-resolve_xVaMXVG9cmdy3adc/"
+      },
+      {
+        "id": "267014849",
+        "publishedAt": "2026-12-11T10:45:00-03:00",
+        "area": "Bancário",
+        "organization": "Santander",
+        "title": "Contratos não reconhecidos",
+        "summary": "Relato de quatro operações consignadas com autorização contestada.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar registros de contratação e liberação.",
+        "docs": "Contratos, extratos e registros de aceite.",
+        "url": "https://www.reclameaqui.com.br/santander/nao-reconheco-contratos-de-emprestimo-consignado-e-solicito-copia-e-suspensao-dos-descontos_hV51jOnrlBIEWKWj/"
+      },
+      {
+        "id": "267035583",
+        "publishedAt": "2026-12-11T13:04:00-03:00",
+        "area": "Bancário",
+        "organization": "Crefaz",
+        "title": "Valor de quitação contestado",
+        "summary": "Relato de crédito de R$ 1.500, pagamentos de cerca de R$ 2.401 e proposta de quitação adicional de R$ 1.700.",
+        "priority": "Revisar provas",
+        "action": "Conferir CET e desconto por liquidação antecipada.",
+        "docs": "Contrato, pagamentos e proposta de quitação.",
+        "url": "https://www.reclameaqui.com.br/crefaz/contratei-emprestimo-em-momento-delicado-e-agora-querem-me-cobrar-um-valor-abusivo-para-quitacao_W0vcYaC5PpEMJWTX/"
+      },
+      {
+        "id": "267014107",
+        "publishedAt": "2026-12-11T10:41:00-03:00",
+        "area": "Bancário",
+        "organization": "Santander",
+        "title": "Desconto após quitação",
+        "summary": "Relato de parcela adicional após encerramento do consignado.",
+        "priority": "Revisar provas",
+        "action": "Conferir baixa e restituição.",
+        "docs": "Contrato, contracheques e protocolos.",
+        "url": "https://www.reclameaqui.com.br/santander/santander-descontou-parcela-de-emprestimo-quitado-e-adia-devolucao-do-meu-dinheiro_pCcX8A3SgStys6G2/"
+      },
+      {
+        "id": "7Q60LhC3dGJ9p8Sk",
+        "publishedAt": "2026-12-11T01:53:00-03:00",
+        "area": "Saúde",
+        "organization": "Qualicorp",
+        "title": "Cobrança e risco de suspensão",
+        "summary": "Relato de faturas divergentes e risco de suspensão da cobertura.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir faturamento e condições de manutenção da cobertura.",
+        "docs": "Contrato, boletos, comprovantes e notificações.",
+        "url": "https://www.reclameaqui.com.br/qualicorp-administradora-de-beneficios/cobrancas-indevidas-e-ameaca-de-bloqueio-do-meu-plano-de-saude-sulamerica_7Q60LhC3dGJ9p8Sk/"
+      }
+    ]
   }
 }
