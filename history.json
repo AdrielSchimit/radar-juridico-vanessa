@@ -1991,8 +1991,8 @@
   },
   "2026-12-12": {
     "day": "2026-12-12",
-    "checkedAt": "2026-12-12T10:03:31-03:00",
-    "coverage": "Pesquisa pública não exaustiva nas páginas individuais indexadas do Reclame Aqui; data original com precisão de minutos. Relatos não comprovam ilícitos. Sem prospecção individual.",
+    "checkedAt": "2026-12-12T15:55:25-03:00",
+    "coverage": "Pesquisa pública não exaustiva em páginas individuais indexadas do Reclame Aqui; publicação original com precisão de minutos. Oito registros previamente validados pela manhã e quatro adicionais nesta rodada. Relatos não comprovam ilícitos. Sem prospecção individual.",
     "cases": [
       {
         "id": "267107909",
@@ -2089,6 +2089,54 @@
         "action": "Verificar titularidade e responsabilidade contratual.",
         "docs": "Matrícula, documentos do leilão e cobranças.",
         "url": "https://www.reclameaqui.com.br/direcional-engenharia/cobranca-indevida-em-meu-nome-por-nova-proprietaria-do-imovel_EbJ6G5TLdxeLoE6w/"
+      },
+      {
+        "id": "267117281",
+        "publishedAt": "2026-12-12T10:07:00-03:00",
+        "area": "Saúde",
+        "organization": "Bradesco Saúde",
+        "title": "Autorização de tratamento revogada",
+        "summary": "Relato de cancelamento administrativo de procedimento previamente autorizado e agendado.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar cobertura e urgência documental.",
+        "docs": "Contrato, autorização e negativa formal.",
+        "url": "https://www.reclameaqui.com.br/bradesco-saude/bradesco-saude-desautorizou-minha-infusao-de-ocrevus-ja-autorizada-e-meu-tratamento-esta-atrasado_HWEqXDKo9B_y2Yp-/"
+      },
+      {
+        "id": "267134093",
+        "publishedAt": "2026-12-12T13:15:00-03:00",
+        "area": "Bancário",
+        "organization": "Banco do Brasil",
+        "title": "Duplicidade de descontos consignados",
+        "summary": "Relato de desconto em folha e novo débito em conta das mesmas parcelas, totalizando R$ 963,77 no segundo débito.",
+        "priority": "Avaliar primeiro",
+        "action": "Conciliar repasses e débitos.",
+        "docs": "Contratos, extratos e comprovantes de desconto.",
+        "url": "https://www.reclameaqui.com.br/banco-do-brasil/fui-cobrada-em-duplicidade-pelo-emprestimo-consignado-e-o-banco-nao-me-atende_c8PL00rf2Ga3YEBf/"
+      },
+      {
+        "id": "267114955",
+        "publishedAt": "2026-12-12T09:39:00-03:00",
+        "area": "Transporte/Logística",
+        "organization": "J&T Express",
+        "title": "Ocorrências recorrentes no transporte de mercadorias",
+        "summary": "Relato de três remessas com problemas de transporte e impacto comercial e financeiro.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar responsabilidade contratual e prejuízos documentados.",
+        "docs": "Conhecimentos de transporte, rastreamentos e comprovantes de prejuízo.",
+        "url": "https://www.reclameaqui.com.br/jet-express/minhas-encomendas-foram-extraviadas-e-a-transportadora-nao-resolve_9bqMBI7YqxzBhT-2/"
+      },
+      {
+        "id": "267115961",
+        "publishedAt": "2026-12-12T09:51:00-03:00",
+        "area": "Empresarial",
+        "organization": "Itaú Empresas",
+        "title": "Cobrança de dívida após saída societária",
+        "summary": "Relato de cobranças recorrentes por operação de crédito supostamente contratada após a transferência da sociedade.",
+        "priority": "Revisar provas",
+        "action": "Conferir alterações societárias e eventual garantia contratual.",
+        "docs": "Alteração contratual, contrato de crédito e registros de cobrança.",
+        "url": "https://www.reclameaqui.com.br/itau-empresas/ligacoes-diarias-ate-no-fim-de-semana-cobrando-divida-que-nao-e-minha_7_ymLSnsE9rDzs_8/"
       }
     ]
   }
