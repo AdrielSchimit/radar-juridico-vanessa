@@ -1988,5 +1988,108 @@
         "url": "https://www.reclameaqui.com.br/qualicorp-administradora-de-beneficios/cobrancas-indevidas-e-ameaca-de-bloqueio-do-meu-plano-de-saude-sulamerica_7Q60LhC3dGJ9p8Sk/"
       }
     ]
+  },
+  "2026-12-12": {
+    "day": "2026-12-12",
+    "checkedAt": "2026-12-12T10:03:31-03:00",
+    "coverage": "Pesquisa pública não exaustiva nas páginas individuais indexadas do Reclame Aqui; data original com precisão de minutos. Relatos não comprovam ilícitos. Sem prospecção individual.",
+    "cases": [
+      {
+        "id": "267107909",
+        "publishedAt": "2026-12-12T07:52:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Banco Itaú",
+        "title": "Formalização de quitação imobiliária pendente",
+        "summary": "Relato de atraso na assinatura após quitação, impedindo entrega de chaves e registro.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir prazos contratuais e formalização.",
+        "docs": "Contrato, comprovante de quitação e protocolos.",
+        "url": "https://www.reclameaqui.com.br/itau/itau-nao-assina-contrato-de-interveniente-quitante-mesmo-apos-quitacao-paga_rc6a-T2zlkj2Pq7P/"
+      },
+      {
+        "id": "267106981",
+        "publishedAt": "2026-12-12T07:26:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Caixa Econômica Federal",
+        "title": "Contrato habitacional indisponível",
+        "summary": "Relato de dificuldade de obter segunda via e registrar imóvel.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar situação registral e obrigações contratuais.",
+        "docs": "Contrato, matrícula e protocolos.",
+        "url": "https://www.reclameaqui.com.br/caixa-economica-federal/nao-recebi-a-2-via-do-meu-contrato-habitacional-e-a-caixa-nao-resolve_O0O3iTqabmHUmJIu/"
+      },
+      {
+        "id": "dYkOoQbPPvzoFbJe",
+        "publishedAt": "2026-12-12T09:08:00-03:00",
+        "area": "Bancário",
+        "organization": "Agibank",
+        "title": "Descontos após parcelas contratadas",
+        "summary": "Relato de dois descontos adicionais de R$ 554,01 e divergência no saldo.",
+        "priority": "Revisar provas",
+        "action": "Conciliar parcelas e repasses.",
+        "docs": "Contrato, contracheques e extratos.",
+        "url": "https://www.reclameaqui.com.br/agibank/fui-cobrado-indevidamente-em-3-parcelas-do-meu-emprestimo-consignado-pelo-agibank_dYkOoQbPPvzoFbJe/"
+      },
+      {
+        "id": "267106721",
+        "publishedAt": "2026-12-12T07:18:00-03:00",
+        "area": "Bancário",
+        "organization": "Banco Mercantil",
+        "title": "Acesso a benefício pendente",
+        "summary": "Relato de indisponibilidade de benefício durante análise de conta.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar motivo e prazo da restrição.",
+        "docs": "Extratos e protocolos.",
+        "url": "https://www.reclameaqui.com.br/banco-mercantil-do-brasil/nao-consigo-acessar-meu-beneficio-e-o-banco-nao-resolve_HAaWayKXNh9KM_5y/"
+      },
+      {
+        "id": "267100799",
+        "publishedAt": "2026-12-12T00:24:00-03:00",
+        "area": "Bancário",
+        "organization": "Reallizi",
+        "title": "Crédito não recebido",
+        "summary": "Relato de empréstimo não disponibilizado e pedido de cancelamento.",
+        "priority": "Revisar provas",
+        "action": "Conferir liberação e cancelamento.",
+        "docs": "Contrato, extratos e mensagens.",
+        "url": "https://www.reclameaqui.com.br/reallizi-cobrancas/nao-recebi-o-emprestimo-prometido-em-24h-e-quero-o-cancelamento_yOLQGjZOXCyp7igy/"
+      },
+      {
+        "id": "267109615",
+        "publishedAt": "2026-12-12T08:24:00-03:00",
+        "area": "Bancário",
+        "organization": "CRED LEVE",
+        "title": "Divergência no crédito liberado",
+        "summary": "Relato de recebimento de R$ 240 ante solicitação de R$ 400 e baixa pendente.",
+        "priority": "Revisar provas",
+        "action": "Comparar condições e pagamentos.",
+        "docs": "Contratos e comprovantes.",
+        "url": "https://www.reclameaqui.com.br/cred-leve/nao-recebi-o-valor-total-do-meu-emprestimo-e-o-aplicativo-nao-resolve_Y4WwSB9dWfezRNHY/"
+      },
+      {
+        "id": "2R8yGFQqgNkcGD9w",
+        "publishedAt": "2026-12-12T04:33:00-03:00",
+        "area": "Bancário",
+        "organization": "Serasa",
+        "title": "Negativação contestada após pagamentos",
+        "summary": "Relato de pagamento ao banco e novo acordo na plataforma, com negativação contestada.",
+        "priority": "Revisar provas",
+        "action": "Conferir pagamentos e registros cadastrais.",
+        "docs": "Acordos, comprovantes e consulta cadastral.",
+        "url": "https://www.reclameaqui.com.br/serasa/paguei-acordo-direto-com-serasa-e-divida-foi-negativada_2R8yGFQqgNkcGD9w/"
+      },
+      {
+        "id": "267109027",
+        "publishedAt": "2026-12-12T08:14:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Direcional Engenharia e Riva Incorporadora",
+        "title": "Cobrança após transferência de imóvel",
+        "summary": "Relato de cobrança vinculada a imóvel anteriormente alienado em leilão.",
+        "priority": "Revisar provas",
+        "action": "Verificar titularidade e responsabilidade contratual.",
+        "docs": "Matrícula, documentos do leilão e cobranças.",
+        "url": "https://www.reclameaqui.com.br/direcional-engenharia/cobranca-indevida-em-meu-nome-por-nova-proprietaria-do-imovel_EbJ6G5TLdxeLoE6w/"
+      }
+    ]
   }
 }
