@@ -2139,5 +2139,96 @@
         "url": "https://www.reclameaqui.com.br/itau-empresas/ligacoes-diarias-ate-no-fim-de-semana-cobrando-divida-que-nao-e-minha_7_ymLSnsE9rDzs_8/"
       }
     ]
+  },
+  "2026-12-13": {
+    "day": "2026-12-13",
+    "checkedAt": "2026-12-13T09:56:24-03:00",
+    "coverage": "Pesquisa pública não exaustiva em páginas individuais indexadas do Reclame Aqui, com data original explícita e precisão de minutos; segundos normalizados. Relatos não comprovam ilícitos. Sem prospecção individual.",
+    "cases": [
+      {
+        "id": "267176547",
+        "publishedAt": "2026-12-13T05:37:00-03:00",
+        "area": "Imobiliário",
+        "organization": "MRV",
+        "title": "Encargos de obra após prazo de entrega",
+        "summary": "Relato de cobrança de evolução de obra após o término do prazo de tolerância informado.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir prazo contratual e encargos posteriores.",
+        "docs": "Contrato, cronograma, boletos",
+        "url": "https://www.reclameaqui.com.br/mrv-engenharia/contestei-a-cobranca-de-evolucao-de-obra-apos-o-prazo-de-entrega-e-a-mrv-nao-resolve_D0ynPXO3RoWTZ9DT/"
+      },
+      {
+        "id": "267179697",
+        "publishedAt": "2026-12-13T08:27:00-03:00",
+        "area": "Bancário",
+        "organization": "Caixa Econômica Federal",
+        "title": "Contestação de transferências Pix",
+        "summary": "Relato de três transferências de R$ 2.798 no total e pedido de recuperação via MED.",
+        "priority": "Revisar provas",
+        "action": "Verificar contestação e procedimento MED.",
+        "docs": "Extratos, protocolos, comprovantes",
+        "url": "https://www.reclameaqui.com.br/caixa-economica-federal/fui-vitima-de-de-emprestimo-e-a-caixa-nao-recuperou-meu-dinheiro_30ufjoQy43CJWYHp/"
+      },
+      {
+        "id": "267179249",
+        "publishedAt": "2026-12-13T08:15:00-03:00",
+        "area": "Bancário",
+        "organization": "meutudo",
+        "title": "Cancelamento de crédito e encargos",
+        "summary": "Relato de pedido de cancelamento no dia seguinte à contratação e cobrança de R$ 2 mil em encargos.",
+        "priority": "Avaliar primeiro",
+        "action": "Verificar modalidade, contratação e cálculo de quitação.",
+        "docs": "Contrato, solicitação de cancelamento, cálculo",
+        "url": "https://www.reclameaqui.com.br/meu-tudo-financeira/pedi-cancelamento-de-emprestimo-no-dia-seguinte-e-me-cobraram-2-mil-de-juros_z_LELNy5Jnc5D8MM/"
+      },
+      {
+        "id": "267174477",
+        "publishedAt": "2026-12-13T01:28:00-03:00",
+        "area": "Bancário",
+        "organization": "Caixa Econômica Federal",
+        "title": "Duplicidade de desconto consignado",
+        "summary": "Relato de débito em conta após desconto em folha, superior à parcela contratada.",
+        "priority": "Avaliar primeiro",
+        "action": "Comparar descontos e cláusulas contratuais.",
+        "docs": "Contrato, holerite, extrato",
+        "url": "https://www.reclameaqui.com.br/caixa-economica-federal/fui-cobrado-em-duplicidade-pelo-emprestimo-consignado-da-caixa_TZO1c17Msa7PqSvj/"
+      },
+      {
+        "id": "267177727",
+        "publishedAt": "2026-12-13T07:13:00-03:00",
+        "area": "Bancário",
+        "organization": "Agibank",
+        "title": "Divergência no valor do crédito",
+        "summary": "Relato de recebimento de R$ 10 mil e contrato de R$ 12 mil.",
+        "priority": "Revisar provas",
+        "action": "Conferir composição do crédito e encargos.",
+        "docs": "Contrato, CET, comprovante de crédito",
+        "url": "https://www.reclameaqui.com.br/agibank/fui-pelo-banco-emprestimo-de-10-mil-consta-12-mil-no-contrato_jy8ok4683ZQrEeF-/"
+      },
+      {
+        "id": "267176359",
+        "publishedAt": "2026-12-13T05:08:00-03:00",
+        "area": "Bancário",
+        "organization": "Creditas",
+        "title": "Encargos após rescisão trabalhista",
+        "summary": "Relato de dificuldade de acesso a boletos e aumento do saldo devedor após rescisão.",
+        "priority": "Revisar provas",
+        "action": "Conferir vencimentos e meios de pagamento.",
+        "docs": "Contrato, boletos, protocolos",
+        "url": "https://www.reclameaqui.com.br/creditas/fui-cobrado-juros-abusivos-em-emprestimo-consignado-apos-rescisao_6nu7eOafPGvxuJZG/"
+      },
+      {
+        "id": "267175657",
+        "publishedAt": "2026-12-13T03:05:00-03:00",
+        "area": "Bancário",
+        "organization": "Advocacia Bellinati Perez",
+        "title": "Cobrança de dívida de terceiro",
+        "summary": "Relato de cobrança atribuída a terceiro e registro de débito contestado.",
+        "priority": "Revisar provas",
+        "action": "Verificar titularidade e origem da cobrança.",
+        "docs": "Contrato, notificações, extratos",
+        "url": "https://www.reclameaqui.com.br/advocacia-bellinati-perez/estao-me-cobrando-indevidamente-por-divida-do-meu-ex-marido_V6HK72AOq7YfFmYK/"
+      }
+    ]
   }
 }
