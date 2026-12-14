@@ -2293,8 +2293,8 @@
   },
   "2026-12-14": {
     "day": "2026-12-14",
-    "checkedAt": "2026-12-14T10:04:00-03:00",
-    "coverage": "Pesquisa não exaustiva de páginas públicas individuais indexadas; data original confirmada com precisão de minutos. Relatos não comprovam ilícitos.",
+    "checkedAt": "2026-12-14T16:02:04-03:00",
+    "coverage": "Pesquisa pública não exaustiva em páginas individuais do Reclame Aqui. Data e horário original de publicação conferidos nas páginas; horários registrados com precisão de minuto e segundos normalizados. Casos selecionados por relevância bancária, imobiliária, empresarial, saúde e transporte/logística. Relatos não comprovam ilícitos; sem dados pessoais ou prospecção individual.",
     "cases": [
       {
         "id": "l4GyCtQmYINaKtAY",
@@ -2319,6 +2319,126 @@
         "action": "Conferir comprovante de entrega e obrigações contratuais.",
         "docs": "Pedido, rastreamento, comprovante de entrega",
         "url": "https://www.reclameaqui.com.br/anjun-express/nao-recebi-minha-compra-online-e-a-transportadora-alega-entrega_R1ud1pIqUwdn9afj/"
+      },
+      {
+        "id": "267255349",
+        "publishedAt": "2026-12-14T10:16:00-03:00",
+        "area": "Empresarial",
+        "organization": "Cora",
+        "title": "Conta empresarial bloqueada após envio de documentos fiscais",
+        "summary": "Relato de manutenção de bloqueio de conta e indisponibilidade de recursos após envio de documentos para comprovação da origem dos valores.",
+        "priority": "Avaliar primeiro",
+        "action": "Examinar fundamento contratual do bloqueio, prazos informados e documentação apresentada.",
+        "docs": "Contrato, notas fiscais, extratos e protocolos",
+        "url": "https://www.reclameaqui.com.br/cora/banco-cora-mantem-conta-bloqueada-mesmo-apos-envio-das-notas-fiscais-descumpre-prazo-e-nao-oferece-atendimento-efetivo_ZCON_JCi2D5fy"
+      },
+      {
+        "id": "267240997",
+        "publishedAt": "2026-12-14T08:41:00-03:00",
+        "area": "Bancário",
+        "organization": "EBANX",
+        "title": "Pix debitado sem confirmação de recebimento pelo estabelecimento",
+        "summary": "Relato de pagamento Pix debitado e confirmado pelo intermediador, mas não reconhecido pelo estabelecimento destinatário.",
+        "priority": "Revisar provas",
+        "action": "Rastrear a transação e identificar a instituição responsável por cada etapa do pagamento.",
+        "docs": "Comprovante Pix, extrato, confirmação do intermediador e resposta do estabelecimento",
+        "url": "https://www.reclameaqui.com.br/ebanx/pix-debitado-e-confirmado-pelo-ebanx-mas-nao-recebido-pelo-estabelecimento-solicito-rastreamento-e-restituicao_9m3jDxM0vce-HMQM/"
+      },
+      {
+        "id": "267234809",
+        "publishedAt": "2026-12-14T06:58:00-03:00",
+        "area": "Bancário",
+        "organization": "Ton - Soluções de Pagamento",
+        "title": "Recebíveis retidos fora do prazo contratado",
+        "summary": "Relato de divergência entre o plano de recebimento imediato e as datas de disponibilização de vendas no crédito.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir plano contratado, agenda de recebíveis e justificativa para alteração dos prazos.",
+        "docs": "Contrato, telas do aplicativo, comprovantes das vendas e extrato de recebíveis",
+        "url": "https://www.reclameaqui.com.br/ton-solucoes-de-pagamento/ton-retém-meus-recebiveis-e-nao-cumpre-plano-de-recebimento-na-hora_5GGegwdryoL-V016/"
+      },
+      {
+        "id": "267232213",
+        "publishedAt": "2026-12-14T03:02:00-03:00",
+        "area": "Transporte/Logística",
+        "organization": "J&T Express",
+        "title": "Roteirização com encaminhamento para localidades distantes",
+        "summary": "Relato de encomenda encaminhada entre cidades distantes do destino, com atraso e ausência de esclarecimento sobre a rota.",
+        "priority": "Revisar provas",
+        "action": "Conferir histórico de rastreamento, prazos e responsabilidade pelo transporte.",
+        "docs": "Nota fiscal, rastreamento e protocolos",
+        "url": "https://www.reclameaqui.com.br/jet-express/meu-pedido-esta-sendo-encaminhado-para-cidades-distantes-e-nao-recebi_RVHmsDpqqO88ppWo/"
+      },
+      {
+        "id": "267231101",
+        "publishedAt": "2026-12-14T01:21:00-03:00",
+        "area": "Transporte/Logística",
+        "organization": "Anjun Express",
+        "title": "Encomendas sem movimentação logística",
+        "summary": "Relato de dois pedidos sem atualização logística suficiente e sem previsão clara de entrega.",
+        "priority": "Revisar provas",
+        "action": "Verificar eventos de rastreamento, prazos prometidos e responsabilidade entre loja e transportadora.",
+        "docs": "Pedidos, rastreamentos e comunicações",
+        "url": "https://www.reclameaqui.com.br/anjun-express/meus-pedidos-da-shein-nao-se-movem-pela-transportadora-anjun-e-nao-tenho-previsibilidade_naVkBt6YamWqTuLU/"
+      },
+      {
+        "id": "267241421",
+        "publishedAt": "2026-12-14T08:45:00-03:00",
+        "area": "Transporte/Logística",
+        "organization": "Diálogo Logística",
+        "title": "Tentativas de entrega registradas e recebimento contestado",
+        "summary": "Relato de registros de tentativas de entrega contestados e pedido de comprovação das visitas ao endereço.",
+        "priority": "Revisar provas",
+        "action": "Solicitar comprovantes operacionais das tentativas e conferir o prazo contratado.",
+        "docs": "Rastreamento, comprovantes de tentativa e pedido",
+        "url": "https://www.reclameaqui.com.br/dialogo-logistica/nao-recebi-minha-compra-da-sephora-e-a-transportadora-alega-tentativas-de-entrega_DyuJbJObG7DlSJxw/"
+      },
+      {
+        "id": "267231683",
+        "publishedAt": "2026-12-14T02:02:00-03:00",
+        "area": "Saúde",
+        "organization": "Bradesco Saúde",
+        "title": "Acesso à assistência prejudicado por indisponibilidade dos canais digitais",
+        "summary": "Relato de dificuldade de acesso à carteirinha e aos canais de atendimento durante a busca por atendimento médico, com despesas particulares informadas.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir vigência da cobertura, elegibilidade, protocolos e eventual reembolso contratual.",
+        "docs": "Contrato, comprovantes de mensalidade, protocolos e recibos médicos",
+        "url": "https://www.reclameaqui.com.br/bradesco-saude/bradesco-saude_GQ7mOVgGsspK1QJz/"
+      },
+      {
+        "id": "267242477",
+        "publishedAt": "2026-12-14T08:54:00-03:00",
+        "area": "Saúde",
+        "organization": "Plano de Saúde Petlove",
+        "title": "Divergência entre carência anunciada e condição aplicada no canal parceiro",
+        "summary": "Relato de carência aplicada em contratação feita por canal parceiro, apesar de oferta de carência zero consultada no site.",
+        "priority": "Revisar provas",
+        "action": "Comparar publicidade, oferta do canal parceiro e condições efetivamente aceitas.",
+        "docs": "Anúncio, proposta, contrato e comprovante de contratação",
+        "url": "https://www.reclameaqui.com.br/porto-pet-saude/carencia-zero-anunciada-no-site-mas-negada-para-quem-contrata-pelo-itau_yTrimSj3jr0N8ssO/"
+      },
+      {
+        "id": "267276373",
+        "publishedAt": "2026-12-14T12:06:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Plano&Plano",
+        "title": "Divergência de cobranças após renegociação imobiliária",
+        "summary": "Relato de valores divergentes entre acordo negociado e cobranças posteriores, com restrição de crédito contestada.",
+        "priority": "Avaliar primeiro",
+        "action": "Auditar a evolução do débito, cumprimento do acordo e origem dos registros de cobrança.",
+        "docs": "Contrato, proposta de renegociação, comprovantes, memória de cálculo e consulta cadastral",
+        "url": "https://www.reclameaqui.com.br/plano-e-plano-construcoes-e-participacoes/planoplano-mantem-cobrancas-divergentes-apos-renegociacao-nao-regulariza-meu-contrato-e-meu-nome-continua-negativado_8PHJYvahovPSLj1C/"
+      },
+      {
+        "id": "267256319",
+        "publishedAt": "2026-12-14T10:22:00-03:00",
+        "area": "Imobiliário",
+        "organization": "Direcional Engenharia e Riva Incorporadora",
+        "title": "Documentação pendente para financiamento imobiliário",
+        "summary": "Relato de atraso no envio de documentos necessários à contratação de financiamento bancário de unidade imobiliária.",
+        "priority": "Avaliar primeiro",
+        "action": "Conferir obrigações documentais, cronograma e custos adicionais atribuídos ao atraso.",
+        "docs": "Instrumento de compra, solicitação de documentos, protocolos e demonstrativo de encargos",
+        "url": "https://www.reclameaqui.com.br/direcional-engenharia/atraso-no-envio-de-documentacao-e-impedimento-de-financiamento-bancario-expondo-cliente-a-prejuizos-financeiros_ddlMTaANOd5QVaZc/"
       }
     ]
   }
