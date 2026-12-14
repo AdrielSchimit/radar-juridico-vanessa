@@ -2290,5 +2290,36 @@
         "url": "https://www.reclameaqui.com.br/jet-express/nao-recebi-minhas-mercadorias-e-dizem-que-foram-entregues_bycsPfIChL58t4Vt/"
       }
     ]
+  },
+  "2026-12-14": {
+    "day": "2026-12-14",
+    "checkedAt": "2026-12-14T10:04:00-03:00",
+    "coverage": "Pesquisa não exaustiva de páginas públicas individuais indexadas; data original confirmada com precisão de minutos. Relatos não comprovam ilícitos.",
+    "cases": [
+      {
+        "id": "l4GyCtQmYINaKtAY",
+        "publishedAt": "2026-12-14T06:55:00-03:00",
+        "area": "Bancário",
+        "organization": "Neon Pagamentos",
+        "title": "Cobrança e negativação contestadas",
+        "summary": "Relato de cobrança relacionada a recursos de investimento e pedido de exclusão de registro de inadimplência.",
+        "priority": "Revisar provas",
+        "action": "Conferir origem do débito e registro de negativação.",
+        "docs": "Extratos, contrato, registro de negativação",
+        "url": "https://www.reclameaqui.com.br/banco-neon/exijo-cancelamento-de-cobranca-indevida-e-exclusao-do-meu-nome-do-spcserasa_l4GyCtQmYINaKtAY/"
+      },
+      {
+        "id": "267213773",
+        "publishedAt": "2026-12-14T03:23:00-03:00",
+        "area": "Transporte/Logística",
+        "organization": "Anjun Express",
+        "title": "Entrega registrada e recebimento contestado",
+        "summary": "Relato de compra não recebida apesar do registro de entrega, com pedido de comprovante.",
+        "priority": "Revisar provas",
+        "action": "Conferir comprovante de entrega e obrigações contratuais.",
+        "docs": "Pedido, rastreamento, comprovante de entrega",
+        "url": "https://www.reclameaqui.com.br/anjun-express/nao-recebi-minha-compra-online-e-a-transportadora-alega-entrega_R1ud1pIqUwdn9afj/"
+      }
+    ]
   }
 }
